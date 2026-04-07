@@ -1,3 +1,6 @@
 src/*
-Prompt.md
+*.md
 .claude/*
+*.qmd
+*.py
+*.pptx
